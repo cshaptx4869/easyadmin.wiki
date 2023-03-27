@@ -38,8 +38,7 @@ var init = {
 
 | 参数 | 说明 | 类型 | 是否必填 | 默认值 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| **init** | `init`
-初始化配置 | object | 是 |  | 一般情况下，请传入上方`init`配置好的初始化参数 |
+| **init** | `init`初始化配置 | object | 是 |  | 一般情况下，请传入上方`init`配置好的初始化参数 |
 | **search** | 是否开启搜索功能 | bool | 否 | true | 开启会自动根据`列`生成搜索表单 |
 | **modifyReload** | 修改属性时是否刷新表格 | bool | 否 | true |  |
 | **toolbar** | table操作栏 | array | 否 | ['refresh','add','delete','export'] | 除了这些内置的，还可以自己进行扩展 |
