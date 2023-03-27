@@ -154,10 +154,8 @@ cols: [[
 ## 列内置templet方法
 | 方法 | 说明 | 备注 |
 | --- | --- | --- |
-| **ea.table.list** | 根据行的`selectList`属性
-返回对应列表值 | 一般类型之类的会用到 |
-| **ea.table.image** | 显示图片 | 行参数`imageHeight`
-是控制图片的高度、`imageWidth`、`imageSplit` |
+| **ea.table.list** | 根据行的`selectList`属性返回对应列表值 | 一般类型之类的会用到 |
+| **ea.table.image** | 显示图片 | 行参数`imageHeight`是控制图片的高度、`imageWidth`、`imageSplit` |
 | **ea.table.url** | 格式化显示链接 |  |
 | **ea.table.switch** | 生成开关组件 | `checked` 选中的值，`tips` 开关提示 |
 | **ea.table.price** | 格式化为价格 | ￥ |
