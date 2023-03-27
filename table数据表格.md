@@ -202,13 +202,11 @@ cols: [[
 | **class** | 样式信息 | string | 否 |  |  |
 | **icon** | 图标信息 | string | 否 |  | 在行操作里面，不建议使用图标 |
 | **title** | 提示信息 | string | 否 | 为空则读取`text`属性 |  |
-| **extra** | 提示信息 | string | 否 | 
- | 表格内的欲加入标题中的行字段。设置后会覆盖 title 配置的值 |
+| **extra** | 提示信息 | string | 否 |  | 表格内的欲加入标题中的行字段。设置后会覆盖 title 配置的值 |
 | **text** | 文本信息 | string | 否 | 为空则读取`title`属性 |  |
 | **method** | 执行方式 | string | 否 | open | 可用值，请参考下方参数说明 |
 | **url** | 请求链接 | string | 是 |  |  |
-| **auth** | 权限规则 | string | 是 |  | 权限规则，具体请参考配置`auth权限验证`
-模块 |
+| **auth** | 权限规则 | string | 是 |  | 权限规则，具体请参考配置`auth权限验证`模块 |
 | **field** | 绑定行字段 | string | 否 | id | 会自动根据此字段生成链接后缀 |
 | **extend** | 扩展属性 | string | 否 |  | 例如弹出层全屏操作，可以加上：`data-full="true"`；`data-external="true"` 可以打开外部 url |
 | **render** | 按钮是否渲染 | function | 否 |  | function(data, option) 函数返回 bool 或者 string。bool 等价于 false 则不渲染。 |
