@@ -64,6 +64,7 @@ ea.table.render({
    - `export`
 
 - 另外可以根据下方提供的参数进行自定义扩展，格式为对象数组
+
 | **参数** | **说明** | **类型** | **是否必填** | **默认值** | **备注** |
 | --- | --- | --- | --- | --- | --- |
 | **class** | 样式信息 | string | 否 | 空 |  |
@@ -119,8 +120,7 @@ toolbar: ['refresh',
 | **searchTip** | 搜索提示语 | string | 否 | 默认获取`title`参数值自动生成 | 请输入xxx |
 | **searchValue** | 表单初始化值 | string | 否 | 空 |  |
 | **selectList** | 下拉列表值 | object | 否 | {} | 设置此参数后，若 `search` 参数未定义则会**自动**设为 `select` |
-| **fieldAlias** | 字段别名 | string | 否 | 与`field`
-参数相等 | 某些特殊情况下才需要，正常用不上 |
+| **fieldAlias** | 字段别名 | string | 否 | 与`field`参数相等 | 某些特殊情况下才需要，正常用不上 |
 
 > 相关参数说明
 
@@ -166,8 +166,7 @@ cols: [[
 | **ea.table.icon** | 显示图标 | `<i class=""></i>` |
 | **ea.table.value** | 格式化数据 | 多层对象数据的显示 |
 | **ea.table.tool** | 列操作栏 | 自动生成列操作栏 |
-| **ea.table.date** | [格式化](http://layui-doc.pearadmin.com/doc/modules/laydate.html#format)时间戳，结合行的
-`format` 属性设置时间格式 | yyyy-MM-dd HH:mm:ss |
+| **ea.table.date** | [格式化](http://layui-doc.pearadmin.com/doc/modules/laydate.html#format)时间戳，结合行的`format` 属性设置时间格式 | yyyy-MM-dd HH:mm:ss |
 | **ea.table.text** | 文本加背景，超出 200px 隐藏 |  |
 
 - **image 配合参数**
