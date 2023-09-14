@@ -6,8 +6,8 @@
 | xm-select | 启用xmSelect | string | 是 |  | 必须作用再 select 元素上 |
 | multiple | 开启多选模式 | string | 否 | | |
 | xm-select-filterable | 开启搜索 | string | 否 | | |
-| xm-select-size | 尺寸	| string | 否 | medium | | |
 | xm-select-toolbar | 工具条 | string | 否 | | |
+| xm-select-size | 尺寸	| string | 否 | medium | | |
 
 > 示例代码
 
