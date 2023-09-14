@@ -23,6 +23,7 @@
   * [上传组件](https://github.com/cshaptx4869/easyadmin/wiki/%E4%B8%8A%E4%BC%A0%E7%BB%84%E4%BB%B6)
   * [时间控件](https://github.com/cshaptx4869/easyadmin/wiki/%E6%97%B6%E9%97%B4%E6%8E%A7%E4%BB%B6)
   * [富文本编辑器](https://github.com/cshaptx4869/easyadmin/wiki/%E5%AF%8C%E6%96%87%E6%9C%AC%E7%BC%96%E8%BE%91%E5%99%A8)
+  * [select多选控件](https://github.com/cshaptx4869/easyadmin/wiki/select%E5%A4%9A%E9%80%89%E6%8E%A7%E4%BB%B6)
 * [使用心得](https://github.com/cshaptx4869/easyadmin/wiki/%E4%BD%BF%E7%94%A8%E5%BF%83%E5%BE%97)
 
 
