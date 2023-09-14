@@ -1,5 +1,7 @@
 # xmSelect多选
-> [https://maplemei.gitee.io/xm-select/#/component/options](https://maplemei.gitee.io/xm-select/#/component/options)
+> 支持大部分的 xm-select 参数，使用格式为 xm-select-*  
+[https://maplemei.gitee.io/xm-select/#/component/options](https://maplemei.gitee.io/xm-select/#/component/options)
+
 
 | 参数 | 说明 | 类型 | 是否必填 | 默认值 | 备注 |
 | --- | --- | --- | --- | --- | --- |
@@ -9,7 +11,7 @@
 | xm-select-toolbar | 工具条 | string | 否 | | |
 | xm-select-size | 尺寸	| string | 否 | medium | | |
 
-> 示例代码
+> 示例代码（注意：layui的form中使用时，需要给select元素加lay-ignore属性）
 
 ```html
 <select name="demo1" multiple xm-select xm-select-filterable xm-select-toolbar>
