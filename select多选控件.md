@@ -5,7 +5,7 @@
 
 | 参数 | 说明 | 类型 | 是否必填 | 默认值 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| xm-select | 启用xmSelect | string | 是 |  | 必须作用再 select 元素上 |
+| xm-select | 启用xmSelect | string | 是 |  | 必须作用在 select 元素上 |
 | multiple | 开启多选模式 | string | 否 | | |
 | xm-select-filterable | 开启搜索 | string | 否 | | |
 | xm-select-toolbar | 工具条 | string | 否 | | |
