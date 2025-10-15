@@ -81,6 +81,7 @@ ea.table.render({
 - `method`执行方式：
    - `open` 弹出层打开
    - `request` 直接 post 请求
+   - `tab` 新标签页打开
    - `none` 需要配合extend自定义参数内容
 > 示例
 
